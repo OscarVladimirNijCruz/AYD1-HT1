@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## v1.0.1
+
+### Corregido
+
+- Reemplazar mi canción favorita por mi álbum favorito.
+
 ## v1.0.0
 
 ### Agregado
